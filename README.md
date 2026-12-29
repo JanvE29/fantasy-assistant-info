@@ -9,6 +9,14 @@ A personal, non-commercial assistant for my own fantasy basketball team.
 - Suggests lineups, streaming pickups and waiver moves.
 - Recommends only: every change in the league is made by me, by hand.
 
+## Example screens
+
+Mockup with sample data (fictional league and players). The interface is in German.
+
+| Today | Roster | Matchup |
+|---|---|---|
+| ![Today: suggested move and matchup forecast](images/heute.png) | ![Roster: lineup with own forecast and ESPN value](images/kader.png) | ![Matchup: weekly score and forecast](images/matchup.png) |
+
 ## How it uses the Yahoo Fantasy Sports API
 
 - **Read-only** access (scope `fspt-r`).
